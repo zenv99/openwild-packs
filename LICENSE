@@ -1,0 +1,37 @@
+Licence for OpenWild region packs
+=================================
+
+This repository distributes OpenWild region packs for free, non-commercial
+use. The packs are provided by Archon Aerospace Inc with no warranty.
+
+The photographs, species lists and other third-party works inside the
+.owpack files remain under the licences of their original authors and
+sources. Those licences include, per work:
+
+  - CC0 and public domain
+  - CC BY
+  - CC BY-SA (share alike: adapted works must use the same licence)
+  - CC BY-NC (non-commercial only)
+  - CC BY-NC-SA (non-commercial and share alike)
+
+Many reference photos are licensed only for non-commercial use. That is a
+condition of the data.
+
+You may download and use these packs with the free OpenWild app.
+
+You must:
+
+  - credit the photographer (and keep the licence notice) when you use a photo;
+  - follow share-alike terms where the licence requires it;
+  - not use these packs, or the photos in them, for advertising, paid
+    products, paid tiers, or other commercial purposes.
+
+Public-domain and CC0 photos do not require credit, but credit is still
+listed in ATTRIBUTION.md when we have it.
+
+This repository's own text files (README, NOTICE, this licence, and the
+generated attribution lists) may be shared for the same free,
+non-commercial purpose of documenting and distributing these packs.
+
+See README.md and ATTRIBUTION.md for sources, counts and photographer
+credits. Contact: zenv9@proton.me.

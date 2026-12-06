@@ -27,7 +27,7 @@ OpenWild is free to download and use. There is no purchase price, paid tier or i
 - Where a licence is share-alike (for example CC BY-SA or CC BY-NC-SA), follow those terms if you adapt or redistribute the photo.
 - Public-domain and CC0 photos do not require credit, but credit is still listed when we have it.
 
-See [ATTRIBUTION.md](ATTRIBUTION.md) for photographer credits and licence counts generated from the packs.
+See [LICENSE](LICENSE) for the pack licence terms, and [ATTRIBUTION.md](ATTRIBUTION.md) for photographer credits and licence counts generated from the packs.
 
 ## Licence summary
 
